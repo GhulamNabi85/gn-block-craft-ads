@@ -1,0 +1,1 @@
+# gn-block-craft-ads
